@@ -10,6 +10,11 @@ Merged contributions:
 
 - **Apache Superset** — [Merged PR #47070](https://github.com/apache/superset/pull/47070): fixed Excel exports converting categorical values like `=2+2` into live spreadsheet formulas instead of text.
 - **Apache Superset** — [Merged PR #47132](https://github.com/apache/superset/pull/47132): fixed dataset duplication silently dropping five column settings.
+- **Apache Superset** — [Merged PR #47193](https://github.com/apache/superset/pull/47193): fixed rolling post-processing discarding rows by position instead of per-window observation count.
+- **Apache Superset** — [Merged PR #47268](https://github.com/apache/superset/pull/47268): fixed Excel exports silently rounding high-precision Decimal values through float conversion.
+- **Apache Superset** — [Merged PR #47289](https://github.com/apache/superset/pull/47289): made legacy prune commands skip with a warning on invalid retention instead of crashing or deleting fresh rows.
+- **Apache Superset** — [Merged PR #47389](https://github.com/apache/superset/pull/47389): fixed dashboard exports overwriting an existing layout row when appending orphan charts.
+- **Apache Superset** — [Merged PR #47347](https://github.com/apache/superset/pull/47347): fixed negative epoch_ms/epoch_us values truncating toward zero instead of flooring.
 - **checkstyle** — [Merged PR #23332](https://github.com/checkstyle/checkstyle/pull/23332): extended `OneStatementPerLineCheck` to cover Java 25 flexible constructor bodies.
 
 ## Projects
