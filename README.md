@@ -16,6 +16,9 @@ Merged contributions:
 - **Apache Superset** — [Merged PR #47389](https://github.com/apache/superset/pull/47389): fixed dashboard exports overwriting an existing layout row when appending orphan charts.
 - **Apache Superset** — [Merged PR #47347](https://github.com/apache/superset/pull/47347): fixed negative epoch_ms/epoch_us values truncating toward zero instead of flooring.
 - **checkstyle** — [Merged PR #23332](https://github.com/checkstyle/checkstyle/pull/23332): extended `OneStatementPerLineCheck` to cover Java 25 flexible constructor bodies.
+- **checkstyle** — [Merged PR #23404](https://github.com/checkstyle/checkstyle/pull/23404): converted 18 expected XPath queries in `XpathRegressionSuppressWarningsTest` to Java text blocks, verified byte-for-byte identical.
+- **checkstyle** — [Merged PR #23407](https://github.com/checkstyle/checkstyle/pull/23407): converted 29 expected XPath queries in `XpathRegressionMatchXpathTest` to Java text blocks, verified byte-for-byte identical.
+- **FOSSASIA Scrum Helper** — [Merged PR #1009](https://github.com/fossasia/scrum_helper/pull/1009): centralised `formatLocalDate` in `scrumHelper.js` so the popup and report share one local-date implementation.
 
 ## Projects
 
