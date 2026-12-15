@@ -15,6 +15,8 @@ Merged contributions:
 - **Apache Superset** — [Merged PR #47289](https://github.com/apache/superset/pull/47289): made legacy prune commands skip with a warning on invalid retention instead of crashing or deleting fresh rows.
 - **Apache Superset** — [Merged PR #47389](https://github.com/apache/superset/pull/47389): fixed dashboard exports overwriting an existing layout row when appending orphan charts.
 - **Apache Superset** — [Merged PR #47347](https://github.com/apache/superset/pull/47347): fixed negative epoch_ms/epoch_us values truncating toward zero instead of flooring.
+- **Apache Superset** — [Merged PR #47424](https://github.com/apache/superset/pull/47424): fixed week-grain time comparisons returning null across year boundaries by keying week joins on the bucket date.
+- **Apache Superset** — [Merged PR #47447](https://github.com/apache/superset/pull/47447): made month/year time shifts apply as per-row calendar arithmetic instead of a fixed timedelta.
 - **checkstyle** — [Merged PR #23332](https://github.com/checkstyle/checkstyle/pull/23332): extended `OneStatementPerLineCheck` to cover Java 25 flexible constructor bodies.
 - **checkstyle** — [Merged PR #23404](https://github.com/checkstyle/checkstyle/pull/23404): converted 18 expected XPath queries in `XpathRegressionSuppressWarningsTest` to Java text blocks, verified byte-for-byte identical.
 - **checkstyle** — [Merged PR #23407](https://github.com/checkstyle/checkstyle/pull/23407): converted 29 expected XPath queries in `XpathRegressionMatchXpathTest` to Java text blocks, verified byte-for-byte identical.
