@@ -6,9 +6,9 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 
 ## Open Source
 
-**32 merged pull requests** across Apache Superset (21), checkstyle (10) and FOSSASIA (1), as of 22 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
+**33 merged pull requests** across Apache Superset (22), checkstyle (10) and FOSSASIA (1), as of 22 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
 
-### Apache — [apache/superset](https://github.com/apache/superset) (21 merged)
+### Apache — [apache/superset](https://github.com/apache/superset) (22 merged)
 
 - [#47070](https://github.com/apache/superset/pull/47070) — fix(excel): quote formulas in categorical columns on Excel export (merged 2026-12-08)
 - [#47132](https://github.com/apache/superset/pull/47132) — fix(dataset): preserve column settings when duplicating a dataset (merged 2026-12-09)
@@ -26,6 +26,7 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 - [#47606](https://github.com/apache/superset/pull/47606) — fix(sql): fall back when a line comment contains a block-comment opener (merged 2026-12-15)
 - [#47639](https://github.com/apache/superset/pull/47639) — fix(sql): respect quoted dots in partition macro table names (merged 2026-12-20)
 - [#47711](https://github.com/apache/superset/pull/47711) — fix(post-processing): stop linear resample extrapolating past series ends (merged 2026-12-19)
+- [#47729](https://github.com/apache/superset/pull/47729) — fix(sql): keep Oracle complex FETCH caps from breaking on duplicate output names (merged 2026-12-22)
 - [#47731](https://github.com/apache/superset/pull/47731) — fix(dashboard): merge extra_form_data append keys instead of dropping them (merged 2026-12-21)
 - [#47815](https://github.com/apache/superset/pull/47815) — fix(jinja): return no-value operators from get_filters (merged 2026-12-21)
 - [#47892](https://github.com/apache/superset/pull/47892) — fix(post-processing): keep pivot aggregates that share a source column (merged 2026-12-20)
