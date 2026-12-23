@@ -6,9 +6,9 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 
 ## Open Source
 
-**33 merged pull requests** across Apache Superset (22), checkstyle (10) and FOSSASIA (1), as of 22 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
+**36 merged pull requests** across Apache Superset (25), checkstyle (10) and FOSSASIA (1), as of 23 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
 
-### Apache — [apache/superset](https://github.com/apache/superset) (22 merged)
+### Apache — [apache/superset](https://github.com/apache/superset) (25 merged)
 
 - [#47070](https://github.com/apache/superset/pull/47070) — fix(excel): quote formulas in categorical columns on Excel export (merged 2026-12-08)
 - [#47132](https://github.com/apache/superset/pull/47132) — fix(dataset): preserve column settings when duplicating a dataset (merged 2026-12-09)
@@ -32,6 +32,9 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 - [#47892](https://github.com/apache/superset/pull/47892) — fix(post-processing): keep pivot aggregates that share a source column (merged 2026-12-20)
 - [#47894](https://github.com/apache/superset/pull/47894) — fix(dataset): stop json_to_dict corrupting string values (merged 2026-12-20)
 - [#47929](https://github.com/apache/superset/pull/47929) — fix(export): include ids in database and dataset export filenames (merged 2026-12-21)
+- [#47936](https://github.com/apache/superset/pull/47936) — fix(sqllab): cap, never enlarge, a non-fixed SQL limit (merged 2026-12-23)
+- [#48294](https://github.com/apache/superset/pull/48294) — fix(dashboard): keep cloned charts queryable when copying with charts (merged 2026-12-23)
+- [#48371](https://github.com/apache/superset/pull/48371) — fix(post-processing): rank rows in the NULL group instead of leaving them unranked (merged 2026-12-22)
 
 ### checkstyle — [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) (10 merged)
 
