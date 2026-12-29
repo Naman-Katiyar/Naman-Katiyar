@@ -6,9 +6,9 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 
 ## Open Source
 
-**36 merged pull requests** across Apache Superset (25), checkstyle (10) and FOSSASIA (1), as of 23 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
+**43 merged pull requests** across Apache Superset (32), checkstyle (10) and FOSSASIA (1), as of 29 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
 
-### Apache — [apache/superset](https://github.com/apache/superset) (25 merged)
+### Apache — [apache/superset](https://github.com/apache/superset) (32 merged)
 
 - [#47070](https://github.com/apache/superset/pull/47070) — fix(excel): quote formulas in categorical columns on Excel export (merged 2026-12-08)
 - [#47132](https://github.com/apache/superset/pull/47132) — fix(dataset): preserve column settings when duplicating a dataset (merged 2026-12-09)
@@ -35,6 +35,13 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 - [#47936](https://github.com/apache/superset/pull/47936) — fix(sqllab): cap, never enlarge, a non-fixed SQL limit (merged 2026-12-23)
 - [#48294](https://github.com/apache/superset/pull/48294) — fix(dashboard): keep cloned charts queryable when copying with charts (merged 2026-12-23)
 - [#48371](https://github.com/apache/superset/pull/48371) — fix(post-processing): rank rows in the NULL group instead of leaving them unranked (merged 2026-12-22)
+- [#48380](https://github.com/apache/superset/pull/48380) — fix(dashboard): keep default filters when copying with duplicated charts (merged 2026-12-25)
+- [#48457](https://github.com/apache/superset/pull/48457) — fix(currency): ignore blank or malformed codes in AUTO currency detection (merged 2026-12-27)
+- [#48586](https://github.com/apache/superset/pull/48586) — fix(pandas-postprocessing): keep all-NULL sum/prod groups null in aggregate (merged 2026-12-28)
+- [#48623](https://github.com/apache/superset/pull/48623) — fix(post-processing): reject pairwise rolling corr/cov instead of corrupting rows (merged 2026-12-28)
+- [#48695](https://github.com/apache/superset/pull/48695) — fix(dashboard): keep extra filters with 0 or false values (merged 2026-12-27)
+- [#48710](https://github.com/apache/superset/pull/48710) — fix(time-range): parse quarter phrases in parse_human_datetime (merged 2026-12-29)
+- [#48715](https://github.com/apache/superset/pull/48715) — fix(pivot-table): apply Series limit in server-side query rebuilds (merged 2026-12-28)
 
 ### checkstyle — [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) (10 merged)
 
