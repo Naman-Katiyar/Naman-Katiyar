@@ -8,7 +8,7 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 
 **57 merged pull requests** across Apache Superset (46), checkstyle (10) and FOSSASIA (1), as of 2 January 2027. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
 
-### Apache — [apache/superset](https://github.com/apache/superset) (32 merged)
+### Apache — [apache/superset](https://github.com/apache/superset) (46 merged)
 
 - [#47070](https://github.com/apache/superset/pull/47070) — fix(excel): quote formulas in categorical columns on Excel export (merged 2026-12-08)
 - [#47132](https://github.com/apache/superset/pull/47132) — fix(dataset): preserve column settings when duplicating a dataset (merged 2026-12-09)
@@ -42,6 +42,20 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 - [#48695](https://github.com/apache/superset/pull/48695) — fix(dashboard): keep extra filters with 0 or false values (merged 2026-12-27)
 - [#48710](https://github.com/apache/superset/pull/48710) — fix(time-range): parse quarter phrases in parse_human_datetime (merged 2026-12-29)
 - [#48715](https://github.com/apache/superset/pull/48715) — fix(pivot-table): apply Series limit in server-side query rebuilds (merged 2026-12-28)
+- [#47886](https://github.com/apache/superset/pull/47886) — fix(sql): convert bare-year columns before time grains on Postgres and DuckDB (merged 2026-12-30)
+- [#47939](https://github.com/apache/superset/pull/47939) — fix(time-comparison): keep main-page groups in offset queries (merged 2026-12-30)
+- [#48192](https://github.com/apache/superset/pull/48192) — fix(versioning): refuse version restores that reclaim a taken identity (merged 2026-12-30)
+- [#48353](https://github.com/apache/superset/pull/48353) — fix(export): keep saved queries whose export filenames collide (merged 2026-12-31)
+- [#48555](https://github.com/apache/superset/pull/48555) — fix(pandas-postprocessing): keep std/var on numpy population statistics (merged 2026-12-30)
+- [#48570](https://github.com/apache/superset/pull/48570) — fix(mssql): keep sub-second precision for epoch_ms/epoch_us columns (merged 2027-01-01)
+- [#48752](https://github.com/apache/superset/pull/48752) — fix(db_engine_specs): stop classifying INTERVAL columns as Integer (merged 2026-12-30)
+- [#48755](https://github.com/apache/superset/pull/48755) — fix(db_engine_specs): floor BigQuery/Datastore sub-hour time grains for pre-1970 timestamps (merged 2026-12-30)
+- [#48761](https://github.com/apache/superset/pull/48761) — fix(db_engine_specs): stop classifying SQL Server timestamp/rowversion columns as temporal (merged 2026-12-31)
+- [#48801](https://github.com/apache/superset/pull/48801) — fix(dataframe)!: quote big integers nested in array and JSON cells (merged 2026-12-31)
+- [#48840](https://github.com/apache/superset/pull/48840) — fix(dashboard): keep exact Decimal values in dashboard Excel exports (merged 2027-01-01)
+- [#48990](https://github.com/apache/superset/pull/48990) — fix(pivot-table): count non-null observations for sample variance/stddev cells (merged 2026-12-30)
+- [#49106](https://github.com/apache/superset/pull/49106) — fix(alerts): handle array and JSON values in alert validators (merged 2027-01-01)
+- [#49126](https://github.com/apache/superset/pull/49126) — fix(histogram): skip infinite values instead of failing the chart (merged 2027-01-02)
 
 ### checkstyle — [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) (10 merged)
 
