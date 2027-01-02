@@ -6,7 +6,7 @@ Google Student Ambassador · Hackathon Coordinator, SanganakShila Society (CSE/I
 
 ## Open Source
 
-**57 merged pull requests** across Apache Superset (32), checkstyle (10) and FOSSASIA (1), as of 29 December 2026. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
+**57 merged pull requests** across Apache Superset (46), checkstyle (10) and FOSSASIA (1), as of 2 January 2027. [All merged PRs](https://github.com/search?q=author%3ANaman-Katiyar+is%3Apr+is%3Amerged&type=pullrequests)
 
 ### Apache — [apache/superset](https://github.com/apache/superset) (32 merged)
 
